@@ -1,0 +1,11 @@
+{
+  "api_url": "https://exchange-api.bulk.trade/api/v1",
+  "leverage_min": 20,
+  "leverage_max": 40,
+  "tp_pct": 0.5,
+  "sl_pct": 2.0,
+  "max_hold_sec": 300,
+  "interval": 60,
+  "max_cycles": 0,
+  "log_level": "INFO"
+}
